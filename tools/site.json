@@ -1,4 +1,7 @@
 {
+  "ref_prefix": "^\\s*([NEWSC]\\d+(?:-\\d+)?)\\s+",
+  "prefer_ko": true,
+  "en_from_name": true,
  "school": "광주과학기술원",
  "school_en": "Gwangju Institute of Science and Technology",
  "name": "광주과학기술원 광주캠퍼스",
