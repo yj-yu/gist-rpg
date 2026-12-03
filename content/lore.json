@@ -25,4 +25,16 @@
   {"rx": "학생회관", "t": "학생회관 식당 메뉴 확인하는 게 아침 첫 일과예요.", "en": "Checking the Student Union menu is my first task every morning."},
   {"rx": "체육관", "t": "체육관에서 땀 좀 흘리면 막혔던 증명이 풀리기도 해요.", "en": "Sweat it out at the gym and sometimes a stuck proof comes loose."}
  ]
+,
+ "seasons": [
+  {"id": "entrance", "months": [3], "icon": "🌱", "t": "새내기 입주", "en": "Freshmen move in", "hint": "학사관에 들러 하우스 배정 확인하기", "hintEn": "Stop by the undergrad dorms and check your house", "rx": "학사관", "xp": 50, "say": "학과 없이 들어왔으니 1년 동안 실컷 기웃거려 보려고요.", "sayEn": "I came in without a major, so I plan to poke around everything for a year."},
+  {"id": "midterm", "months": [4, 10], "icon": "📝", "t": "중간고사 기간", "en": "Midterm exams", "hint": "오룡관 시험장 자리 확인하기", "hintEn": "Find your exam seat at Oryong Hall", "rx": "오룡관", "xp": 60, "say": "축제 무대였던 오룡관에 책상이 깔리면 분위기가 확 달라져요.", "sayEn": "Once desks fill Oryong Hall, where the festival stage stood, the mood changes completely."},
+  {"id": "fest", "months": [5], "icon": "🎉", "t": "축제 주간", "en": "Festival week", "hint": "학생회관 쪽 부스 둘러보기", "hintEn": "Check out the booths near the Student Center", "rx": "학생회관", "xp": 60, "say": "실험 걸어 놓고 잠깐 공연 보러 나왔어요. 타이머는 주머니에 있어요.", "sayEn": "I left an experiment running and slipped out for the show. The timer's in my pocket."},
+  {"id": "final", "months": [6, 12], "icon": "📚", "t": "기말고사 기간", "en": "Final exams", "hint": "대학동 빈 강의실에서 마지막 문제 풀기", "hintEn": "Work the last problems in an empty College Building classroom", "rx": "^대학 [ABC]동$", "xp": 70, "say": "소규모 수업이라 시험도 숨을 데가 없어요. 다 아는 얼굴이거든요.", "sayEn": "Small classes mean nowhere to hide on exam day. Everyone knows your face."},
+  {"id": "commence", "months": [2, 8], "icon": "🎓", "t": "학위수여식", "en": "Commencement", "hint": "오룡관 앞 꽃다발 구경 가기", "hintEn": "Go see the bouquets outside Oryong Hall", "rx": "오룡관", "xp": 60, "say": "여기는 여름에도 학위수여식이 있어요. 첫 박사가 8월에 나왔대요.", "sayEn": "There's a summer commencement here too. The first PhD was awarded in August."},
+  {"id": "summer", "months": [7, 8], "icon": "🔬", "t": "여름 방학 연구 참여", "en": "Summer research break", "hint": "연구동 하나 골라 실험실 구경하기", "hintEn": "Pick a research building and peek into a lab", "kind": "lab", "xp": 50, "say": "방학이라 수업은 없는데 실험실 출석률은 오히려 올라가요.", "sayEn": "No classes over the break, yet lab attendance somehow goes up."},
+  {"id": "fall", "months": [9], "icon": "🚲", "t": "2학기 개강", "en": "Fall semester starts", "hint": "체육관에서 새 학기 체력 다지기", "hintEn": "Build up some stamina at the gym for the new term", "rx": "^체육관$", "xp": 40, "say": "선선해지니까 주말마다 영산강 자전거 길이 붐벼요.", "sayEn": "Now that it's cooler, the Yeongsan River bike path is busy every weekend."},
+  {"id": "autumn", "months": [11], "icon": "🍂", "t": "늦가을 산책", "en": "Late autumn walk", "hint": "중앙도서관 창가에서 해 지는 것 보기", "hintEn": "Watch the sunset from a Central Library window seat", "rx": "중앙도서관", "xp": 40, "say": "시민의 숲에 낙엽이 쌓이면 조각들이 더 쓸쓸해 보여요.", "sayEn": "When leaves pile up in the Citizens' Forest, the sculptures look a bit lonelier."},
+  {"id": "winter", "months": [1], "icon": "❄️", "t": "겨울방학", "en": "Winter break", "hint": "대학원 기숙사 쪽 불빛 따라 걷기", "hintEn": "Follow the lights over to the grad dorms", "rx": "대학원 기숙사", "xp": 50, "say": "학부생은 다 집에 갔는데 대학원 기숙사 창문은 그대로 밝아요.", "sayEn": "The undergrads have all gone home, but the grad dorm windows are as bright as ever."}
+ ]
 }
