@@ -1,0 +1,28 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {"t": "건물 번호에 C, N, S, E, W가 붙어서 처음엔 나침반 들고 다니는 기분이었어요.", "en": "Buildings start with C, N, S, E or W, so at first it felt like I needed a compass."},
+  {"t": "1학년 때 이것저것 다 들어 보고 전공을 고르니까 오히려 고민이 길어졌어요.", "en": "We try everything in first year before picking a major. Somehow that made the decision harder."},
+  {"t": "수업이 소규모라 졸면 바로 티가 나요. 그래서 커피가 필수예요.", "en": "Classes are small, so dozing off gets noticed right away. Coffee is mandatory."},
+  {"t": "오룡호 오리들은 사람을 별로 안 무서워해요. 오히려 제가 비켜 줘요.", "en": "The ducks on Oryongho aren't scared of people. I'm usually the one stepping aside."},
+  {"t": "캠퍼스가 평평해서 자전거가 최고예요. 주말엔 영산강 따라 달려요.", "en": "The campus is flat, so bikes rule. On weekends I ride along the Yeongsan River."},
+  {"t": "언젠가 강변길 끝까지 담양 가 보는 게 목표예요.", "en": "Someday I want to ride the river path all the way to Damyang."},
+  {"t": "하우스끼리 파티 초대장이 오면 그 주는 과제가 이상하게 많아요.", "en": "Whenever another house sends a party invite, that week somehow has the most homework."},
+  {"t": "시민의 숲 조각들 사이로 걸으면 머리가 좀 식어요.", "en": "Walking among the sculptures in the Citizens' Forest cools my head down."},
+  {"t": "시험을 오룡관에서 보니까 축제 때 그 무대가 좀 낯설게 느껴져요.", "en": "We take exams in Oryong Hall, so seeing it as a festival stage feels a little strange."},
+  {"t": "실험 기다리는 동안 산책하는 게 여기선 흔한 풍경이에요.", "en": "Taking a walk while an experiment runs is a common sight here."},
+  {"t": "광주 시내 나가는 날은 거의 소풍 가는 기분이에요.", "en": "A trip into downtown Gwangju feels almost like a school outing."},
+  {"t": "여름엔 덥고 습해서 연구실 에어컨이 그렇게 고마울 수가 없어요.", "en": "Summers are hot and humid. I've never been so grateful for lab air conditioning."},
+  {"t": "옛 이름이 K-JIST였다고 하면 후배들이 처음 듣는 표정을 지어요.", "en": "When I mention the old name K-JIST, younger students look like it's news to them."},
+  {"t": "질문 많이 하는 게 여기 분위기예요. 저도 덕분에 덜 부끄러워졌어요.", "en": "Asking lots of questions is the culture here. It made me less shy too."}
+ ],
+ "near": [
+  {"rx": "오룡관", "t": "오룡관은 졸업식, 축제, 시험장까지 다 해요. 학교의 만능 건물이에요.", "en": "Oryong Hall does commencement, festivals and exams. It's the school's all-purpose building."},
+  {"rx": "도서관", "t": "도서관 창가 자리는 해 질 때 빛이 제일 좋아요.", "en": "The library window seats get the best light at sunset."},
+  {"rx": "고등광기술연구소|극초단광양자빔", "t": "저 연구소에선 레이저를 다룬대요. 지나갈 때마다 괜히 눈을 가늘게 떠요.", "en": "They work with lasers in that institute. I squint every time I walk by, for no reason."},
+  {"rx": "학사관", "t": "학사관 하우스마다 분위기가 달라요. G, I, S, T 중에 어디세요?", "en": "Each dorm house has its own vibe. G, I, S or T, which are you?"},
+  {"rx": "대학원 기숙사", "t": "대학원 기숙사 쪽은 밤늦게까지 불이 많이 켜져 있어요.", "en": "Lots of lights stay on late over at the graduate dorms."},
+  {"rx": "학생회관", "t": "학생회관 식당 메뉴 확인하는 게 아침 첫 일과예요.", "en": "Checking the Student Union menu is my first task every morning."},
+  {"rx": "체육관", "t": "체육관에서 땀 좀 흘리면 막혔던 증명이 풀리기도 해요.", "en": "Sweat it out at the gym and sometimes a stuck proof comes loose."}
+ ]
+}
