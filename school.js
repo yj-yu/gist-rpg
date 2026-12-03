@@ -1,5 +1,5 @@
 /* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
-   지금 campus.json 과 start 는 공용 뼈대(경북대 지도)를 임시로 쓴다. 실제 캠퍼스 지도를 맞출 때 start, yaw, quests 를 함께 바꾼다. */
+   campus.json 은 GIST 광주캠퍼스 OSM 지도(tools/site.json). start 는 첨단과기로 정문 안쪽에서 북쪽을 본다. */
 window.SCHOOL = {
  "id": "gist",
  "short": [
@@ -15,10 +15,10 @@ window.SCHOOL = {
   "Gwangju campus"
  ],
  "start": [
-  320,
-  581
+  -170,
+  372
  ],
- "yaw": -2.567,
+ "yaw": 3.1416,
  "titles": [
   [
    1,
@@ -68,6 +68,36 @@ window.SCHOOL = {
  ],
  "quests": [
   {
+   "id": "laser",
+   "t": [
+    "빛의 길: 고등광기술연구소, 극초단광양자빔시설, 신재생에너지연구동",
+    "Path of light: photonics institute, quantum beam facility, renewable energy lab"
+   ],
+   "rx": "고등광기술연구소|극초단광양자빔시설|신재생에너지연구동",
+   "goal": 3,
+   "xp": 120
+  },
+  {
+   "id": "eecs",
+   "t": [
+    "전기전자컴퓨터공학동 A, B, C 모두 들르기",
+    "Visit all three EECS buildings"
+   ],
+   "rx": "전기전자컴퓨터공학동",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "college",
+   "t": [
+    "GIST대학 A, B, C동 둘러보기",
+    "Tour GIST College Bldgs A, B and C"
+   ],
+   "rx": "^대학 [ABC]동$",
+   "goal": 3,
+   "xp": 90
+  },
+  {
    "id": "lib",
    "t": [
     "도서관 찾아가기",
@@ -90,10 +120,10 @@ window.SCHOOL = {
   {
    "id": "food",
    "t": [
-    "식당과 카페 두 곳 찾기",
-    "Find two places to eat"
+    "학생회관 두 곳과 커뮤니티 라운지에서 밥 먹을 곳 찾기",
+    "Find food at the two student unions and the lounge"
    ],
-   "kind": "food",
+   "rx": "학생회관|라운지",
    "goal": 2,
    "xp": 60
   },
@@ -118,7 +148,7 @@ window.SCHOOL = {
    "xp": 80
   }
  ],
- "testBuilding": "본관"
+ "testBuilding": "중앙도서관"
 };
 document.documentElement.style.setProperty("--c1", "#7a1f2b");
 document.documentElement.style.setProperty("--c2", "#c4a24c");

@@ -2,12 +2,24 @@
  "note": "공개 자료로 확인한 사실만. 실존 인물 이름 금지. 출처는 docs/CONTENT.md. 각 항목에 en.",
  "facts": [
   {
-   "t": "광주과학기술원은 광주 북구 오룡동에 있다.",
-   "en": "Gwangju Institute of Science and Technology is in Oryong-dong, Buk-gu, Gwangju."
+   "t": "광주과학기술원은 광주 북구 오룡동, 첨단과학산업단지 안에 있다.",
+   "en": "GIST sits in Oryong-dong, Buk-gu, Gwangju, inside the Cheomdan high-tech district."
   },
   {
-   "t": "광주 첨단과학산업단지 안에 있는 과학기술원이다.",
-   "en": "A science and technology institute inside Gwangju's high-tech industrial district."
+   "t": "1993년 세워졌고 1995년 첫 대학원생을 받았다.",
+   "en": "Founded in 1993, it took its first graduate students in 1995."
+  },
+  {
+   "t": "2010년 학사과정인 GIST대학을 열었다.",
+   "en": "Its undergraduate college, GIST College, opened in 2010."
+  },
+  {
+   "t": "건물마다 C, N, S, E, W로 시작하는 번호가 붙어 있다. 가운데, 북, 남, 동, 서 구역이다.",
+   "en": "Every building has a number starting with C, N, S, E or W for the central, north, south, east and west zones."
+  },
+  {
+   "t": "고등광기술연구소는 레이저와 광기술을 연구하는 곳이다.",
+   "en": "The Advanced Photonics Research Institute works on lasers and photonics."
   }
  ],
  "kind": {

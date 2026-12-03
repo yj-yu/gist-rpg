@@ -86,10 +86,19 @@ def kind(name, tags):
         if re.search(rx, name or '', re.I): return k
     return 'lecture'
 REF = re.compile(r'\s*\(?\s*([NEWS]\d+(?:-\d+)?)\s*\)?\s*$')
+PRE = re.compile(r'^\s*([NEWSC]\d+(?:-\d+)?)\s+')   # 'C9 Dasan Bldg.' 처럼 번호가 앞에 오는 이름(GIST)
+KO = CFG.get('ko', {})   # 건물 번호 → 한국어 이름(OSM에 영어 이름만 있을 때)
 def split_name(tags):
     n = tags.get('name') or ''; d = tags.get('ref')
     m = REF.search(n)
     if m: d = d or m.group(1); n = n[:m.start()].strip()
+    m = PRE.match(n)
+    if m: d = d or m.group(1); n = n[m.end():].strip()
+    if d in KO:
+        t = re.search(r'\s(\d+|[A-Z])$', n)   # 'Graduate School Dormitory 3' → {n}=3
+        n = KO[d].replace('{n}', t.group(1) if t else '').replace('  ', ' ').replace(' 동', '')
+    elif n in CFG.get('ko_by_en', {}): n = CFG['ko_by_en'][n]
+    elif tags.get('name:ko') and not re.search('[가-힣]', n): n = tags['name:ko']
     return n, d
 
 bs = []
@@ -115,8 +124,8 @@ def addb(ringids, tags, wid=None):
     if h: fl = lv or max(1, round(h / 3.7)); hs = 'height'
     elif lv: fl = lv; h = fl * 3.8 + 1.2; hs = 'levels'
     else: fl = dflt; h = fl * 3.7 + 1; hs = 'default'
-    en = tags.get('name:en')
-    if en: en = REF.sub('', en).strip() or None
+    en = tags.get('name:en') or (tags.get('name') if tags.get('name') and not re.search('[가-힣]', tags['name']) else None)
+    if en: en = PRE.sub('', REF.sub('', en)).strip().replace('＆', '&') or None
     bs.append({'n': n, 'd': d, 'en': en, 'fl': int(fl), 'h': round(h, 1), 'hs': hs, 'p': pts,
                'c': [round(cx, 1), round(cz, 1)], 'k': k, 'in': ins, 'mat': tags.get('building:material'),
                'col': tags.get('building:colour'), 'rcol': tags.get('roof:colour'), 'osm': int(wid) if wid else None})

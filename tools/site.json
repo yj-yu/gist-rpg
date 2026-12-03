@@ -1,33 +1,32 @@
 {
- "_note": "임시: 공용 뼈대(경북대 대구캠퍼스) 지도 설정. 실제 캠퍼스로 맞출 때 name, origin, bbox, campus_way 를 바꾸고 fetch_osm.py, build_campus.py 를 다시 돌린다.",
  "school": "광주과학기술원",
  "school_en": "Gwangju Institute of Science and Technology",
- "name": "경북대학교 대구캠퍼스",
- "name_en": "Kyungpook National University, Daegu campus",
+ "name": "광주과학기술원 광주캠퍼스",
+ "name_en": "GIST, Gwangju campus",
  "origin": [
-  128.6104,
-  35.8905
+  126.8426,
+  35.2285
  ],
  "bbox": [
-  128.5999,
-  35.8815,
-  128.6208,
-  35.8994
+  126.832,
+  35.2195,
+  126.8535,
+  35.2375
  ],
  "tiles": [
   3,
   3
  ],
  "campus_relation": null,
- "campus_way": 224705986,
+ "campus_way": 475431872,
  "kinds": [
   [
    "dorm",
-   "생활관|기숙사|학사|BTL|dormitory"
+   "생활관|기숙사|학사관|아파트|dormitory|apartment"
   ],
   [
    "food",
-   "식당|카페|cafeteria|restaurant|cafe|복지관"
+   "식당|카페|라운지|cafeteria|restaurant|cafe|lounge"
   ],
   [
    "library",
@@ -35,16 +34,67 @@
   ],
   [
    "club",
-   "학생회관|체육관|강당|문화관|스포츠|gym"
+   "학생회관|체육관|강당|오룡관|student union|gym"
   ],
   [
    "admin",
-   "본부|본관|행정|admin"
+   "본부|행정|admin"
   ],
   [
    "lab",
-   "연구|실험|센터|온실|institute|lab"
+   "연구|실험|센터|시설|발전|창업|institute|lab|research|facility|incubator"
   ]
  ],
- "overrides": {}
+ "overrides": {},
+ "ko": {
+  "C1": "전기전자컴퓨터공학동 A",
+  "C2": "전기전자컴퓨터공학동 B",
+  "C3": "전기전자컴퓨터공학동 C",
+  "C4": "금호관",
+  "C7": "삼성환경연구동",
+  "C9": "다산빌딩",
+  "C10": "신재생에너지연구동",
+  "C11": "중앙연구기기센터",
+  "N1": "중앙도서관",
+  "N2": "LG도서관",
+  "N3": "교수아파트 {n}동",
+  "N4": "대학 A동",
+  "N5": "대학 B동",
+  "N6": "대학 C동",
+  "S1": "기계공학동",
+  "S2": "대학본부",
+  "S3": "생명과학동",
+  "S4": "금호연구관",
+  "S5": "신소재공학동",
+  "S6": "지구환경공학동",
+  "S7": "AI대학원",
+  "S8": "창업보육센터 A",
+  "W1": "오룡관",
+  "W2": "체육관",
+  "W3": "국제관",
+  "W4": "대학원 기숙사 {n}동",
+  "W5": "기혼자 아파트",
+  "W6": "제1학생회관",
+  "W7": "대학원 기숙사 9동",
+  "W10": "커뮤니티 라운지",
+  "W11": "시설관리동",
+  "W12": "창업보육센터 B",
+  "W13": "중앙창고",
+  "W14": "창업보육생산동",
+  "E2": "실험동물자원센터",
+  "E3": "산학협력연구동",
+  "E4": "에너지센터",
+  "E5": "고등광기술연구소",
+  "E6": "극초단광양자빔시설",
+  "E7": "국제협력동",
+  "E9": "제2학생회관",
+  "E11": "학사관 A동",
+  "E12": "학사관 B동"
+ },
+ "ko_by_en": {
+  "Power Plant": "발전동",
+  "Graduate School Dormitory 1~8": "대학원 기숙사 1~8동",
+  "GIST Childcare Center": "GIST 어린이집",
+  "Faculty Housing": "교수 숙소"
+ }
 }
