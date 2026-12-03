@@ -1,0 +1,333 @@
+{
+ "note": "GIST 광주캠퍼스 역할과 명소. 건물 이름은 campus.json(OSM + tools/site.json ko). 실존 인물 이름 금지.",
+ "spots": [
+  {
+   "id": "gate",
+   "n": "정문",
+   "r": 24,
+   "d": "첨단과기로 쪽에서 들어오는 문. 여기서부터 오룡동 캠퍼스 여행이 시작된다.",
+   "en": {
+    "n": "Main Gate",
+    "d": "The gate off Cheomdangwagi-ro. Your Oryong-dong campus trip starts here."
+   },
+   "c": [
+    -170,
+    372
+   ]
+  },
+  {
+   "id": "pond",
+   "n": "중앙연못",
+   "r": 30,
+   "d": "캠퍼스 한가운데 연못. 오리 몇 마리가 실험 결과를 기다리는 사람들보다 느긋하다.",
+   "en": {
+    "n": "Central Pond",
+    "d": "The pond at the heart of campus. The ducks are calmer than anyone waiting on experiment results."
+   },
+   "c": [
+    -136,
+    195
+   ],
+   "area": "광주과학기술원 중앙연못"
+  },
+  {
+   "id": "forest",
+   "n": "중앙숲",
+   "r": 30,
+   "d": "건물 사이에 남겨 둔 숲. 그늘 아래 벤치에서 코드가 잘 풀린다는 말이 있다.",
+   "en": {
+    "n": "Central Woods",
+    "d": "Woods kept between the buildings. They say code compiles better on the shaded bench."
+   },
+   "c": [
+    -36,
+    80
+   ],
+   "area": "GIST 중앙숲"
+  },
+  {
+   "id": "laser",
+   "n": "레이저 연구동 앞",
+   "r": 30,
+   "d": "고등광기술연구소와 극초단광양자빔시설 앞. 아주 짧고 센 빛을 다루는 곳이다.",
+   "en": {
+    "n": "Laser Labs",
+    "d": "Outside the Advanced Photonics Research Institute and the ultrashort quantum beam facility, where very short and very strong light is studied."
+   },
+   "c": [
+    205,
+    95
+   ],
+   "near": "고등광기술연구소",
+   "dx": -20,
+   "dz": -30
+  },
+  {
+   "id": "field",
+   "n": "풋살경기장",
+   "r": 30,
+   "d": "저녁이면 연구실 대항 풋살이 열리는 곳. 공보다 응원 소리가 더 빠르다.",
+   "en": {
+    "n": "Futsal Court",
+    "d": "Where lab-versus-lab futsal happens in the evening. The cheering travels faster than the ball."
+   },
+   "c": [
+    375,
+    8
+   ],
+   "area": "GIST 풋살경기장"
+  }
+ ],
+ "roles": [
+  {
+   "id": "fresh",
+   "icon": "🎒",
+   "n": "GIST대학 새내기",
+   "d": "입학 첫 주. 기숙사와 강의동, 도서관 길을 익힌다.",
+   "color": "#1a5fb4",
+   "xp": 160,
+   "en": {
+    "n": "GIST College Freshman",
+    "d": "First week. Learn the way between dorm, classrooms and library."
+   },
+   "steps": [
+    {
+     "t": "정문에서 출발하기",
+     "say": "입학 첫 주. 캐리어 바퀴 소리가 캠퍼스 길에 울린다.",
+     "en": {
+      "t": "Start at the Main Gate",
+      "say": "First week. Suitcase wheels rattle along the campus road."
+     },
+     "spot": "gate"
+    },
+    {
+     "t": "학사관 A동에 짐 풀기(E)",
+     "say": "방 배정표를 확인하고 룸메이트와 어색하게 인사한다.",
+     "en": {
+      "t": "Unpack at College Dorm A (E)",
+      "say": "You check the room list and trade an awkward hello with your roommate."
+     },
+     "b": "학사관 A동"
+    },
+    {
+     "t": "대학 A동 첫 수업 듣기(E)",
+     "say": "기초 과목 첫 시간. 칠판 가득 미분 기호가 쏟아진다.",
+     "en": {
+      "t": "First class in College Bldg A (E)",
+      "say": "First session of a core course. The board fills with derivatives."
+     },
+     "b": "대학 A동"
+    },
+    {
+     "t": "중앙도서관에서 자리 찾기(E)",
+     "say": "창가 자리를 잡았다. 첫 과제 마감이 벌써 달력에 있다.",
+     "en": {
+      "t": "Find a seat in the Central Library (E)",
+      "say": "You grab a window seat. The first assignment deadline is already on the calendar."
+     },
+     "b": "중앙도서관"
+    },
+    {
+     "t": "중앙연못에서 동기들과 쉬기",
+     "say": "연못가에 앉아 각자 고향 이야기를 꺼낸다.",
+     "en": {
+      "t": "Rest by the Central Pond with classmates",
+      "say": "By the pond everyone shares stories from home."
+     },
+     "spot": "pond"
+    }
+   ]
+  },
+  {
+   "id": "grad",
+   "icon": "🔬",
+   "n": "광학 대학원생",
+   "d": "레이저 실험 주간. 연구동과 연구실 사이를 오간다.",
+   "color": "#5b3f8c",
+   "xp": 170,
+   "en": {
+    "n": "Photonics Grad Student",
+    "d": "Laser experiment week. Back and forth between buildings."
+   },
+   "steps": [
+    {
+     "t": "정문으로 출근하기",
+     "say": "밤새 돌린 시뮬레이션이 끝났다는 알림. 발걸음이 빨라진다.",
+     "en": {
+      "t": "Commute in through the Main Gate",
+      "say": "A notification says the overnight simulation finished. You walk faster."
+     },
+     "spot": "gate"
+    },
+    {
+     "t": "중앙연구기기센터 장비 예약하기(E)",
+     "say": "예약표 빈칸이 딱 하나 남았다. 담당 선생님이 사용법을 다시 짚어 준다.",
+     "en": {
+      "t": "Book an instrument at Central Research Facilities (E)",
+      "say": "One slot left on the sheet. The facility staff walk you through the steps again."
+     },
+     "b": "중앙연구기기센터"
+    },
+    {
+     "t": "레이저 연구동 앞에서 보안경 챙기기",
+     "say": "보안경 끈을 조이며 오늘 정렬은 한 번에 되길 빈다.",
+     "en": {
+      "t": "Grab safety goggles at the laser labs",
+      "say": "Tightening the goggle strap, you hope the alignment works first try."
+     },
+     "spot": "laser"
+    },
+    {
+     "t": "중앙숲에서 머리 식히기",
+     "say": "나무 사이를 걷다 보니 빗나간 빛의 원인이 떠오른다.",
+     "en": {
+      "t": "Clear your head in the Central Woods",
+      "say": "Walking under the trees, you realise why the beam drifted."
+     },
+     "spot": "forest"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "icon": "🤖",
+   "n": "AI대학원 연구원",
+   "d": "모델 학습이 도는 동안 캠퍼스를 한 바퀴 돈다.",
+   "color": "#0f766e",
+   "xp": 160,
+   "en": {
+    "n": "AI Grad Researcher",
+    "d": "While the model trains, take a lap around campus."
+   },
+   "steps": [
+    {
+     "t": "AI대학원에서 학습 시작하기(E)",
+     "say": "학습 시작 버튼을 눌렀다. 예상 시간 여섯 시간. 산책할 시간이다.",
+     "en": {
+      "t": "Start a training run at the AI Graduate School (E)",
+      "say": "You hit start. Six hours estimated. Time for a walk."
+     },
+     "b": "AI대학원"
+    },
+    {
+     "t": "다산빌딩 세미나 듣기(E)",
+     "say": "발표 자료 한 장에서 다음 실험 아이디어를 얻는다.",
+     "en": {
+      "t": "Catch a seminar in Dasan Bldg (E)",
+      "say": "One slide gives you the idea for your next experiment."
+     },
+     "b": "다산빌딩"
+    },
+    {
+     "t": "중앙연못 한 바퀴",
+     "say": "손실 그래프가 내려가길 빌며 연못을 돈다.",
+     "en": {
+      "t": "Walk around the Central Pond",
+      "say": "You circle the pond, hoping the loss curve keeps going down."
+     },
+     "spot": "pond"
+    },
+    {
+     "t": "제1학생회관에서 저녁 먹기(E)",
+     "say": "식판을 들고 앉자 학습이 절반쯤 끝났다는 알림이 온다.",
+     "en": {
+      "t": "Dinner at Student Union 1 (E)",
+      "say": "As you sit down with your tray, a ping says training is halfway done."
+     },
+     "b": "제1학생회관"
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "icon": "🗂️",
+   "n": "교직원",
+   "d": "행사 날. 보이지 않는 곳에서 학교가 굴러가게 만든다.",
+   "color": "#2f6f4f",
+   "xp": 150,
+   "en": {
+    "n": "University Staff",
+    "d": "Event day. You keep the school running from behind the scenes."
+   },
+   "steps": [
+    {
+     "t": "대학본부에서 행사 준비 회의(E)",
+     "say": "좌석 배치, 안내판, 비 올 때 동선까지. 회의록이 세 장째다.",
+     "en": {
+      "t": "Event prep meeting at the Administration Bldg (E)",
+      "say": "Seating, signs, even a rain plan. The minutes are on page three."
+     },
+     "b": "대학본부"
+    },
+    {
+     "t": "정문 안내판 확인",
+     "say": "방문객이 헤매지 않게 화살표 방향을 한 번 더 본다.",
+     "en": {
+      "t": "Check the signs at the Main Gate",
+      "say": "You double-check the arrows so visitors don't get lost."
+     },
+     "spot": "gate"
+    },
+    {
+     "t": "오룡관 무대 점검(E)",
+     "say": "마이크 하나가 말썽이다. 시설 담당과 함께 금방 고친다.",
+     "en": {
+      "t": "Check the stage at Oryong Hall (E)",
+      "say": "One mic acts up. You fix it quickly with the facilities team."
+     },
+     "b": "오룡관"
+    }
+   ]
+  },
+  {
+   "id": "walker",
+   "icon": "🚶",
+   "n": "저녁 산책객",
+   "d": "동네 주민. 해 질 녘 캠퍼스 숲길을 걷는다.",
+   "color": "#9a6b1f",
+   "xp": 120,
+   "en": {
+    "n": "Evening Walker",
+    "d": "A neighbour who walks the campus woods at sunset."
+   },
+   "steps": [
+    {
+     "t": "정문으로 들어서기",
+     "say": "저녁 바람이 선선하다. 오늘은 숲길로 돌아 보기로 한다.",
+     "en": {
+      "t": "Enter through the Main Gate",
+      "say": "A cool evening breeze. Today you try the woodland path."
+     },
+     "spot": "gate"
+    },
+    {
+     "t": "중앙숲 걷기",
+     "say": "새소리와 멀리 연구동 불빛이 섞인다.",
+     "en": {
+      "t": "Walk the Central Woods",
+      "say": "Birdsong mixes with lights from the lab buildings."
+     },
+     "spot": "forest"
+    },
+    {
+     "t": "중앙연못 한 바퀴",
+     "say": "연못 위로 노을이 내려앉는다.",
+     "en": {
+      "t": "Loop the Central Pond",
+      "say": "Sunset settles on the water."
+     },
+     "spot": "pond"
+    },
+    {
+     "t": "풋살경기장에서 마무리",
+     "say": "연구실 대항전 응원 소리를 들으며 걷기를 마친다.",
+     "en": {
+      "t": "Finish at the futsal court",
+      "say": "You finish to the sound of a lab-versus-lab match."
+     },
+     "spot": "field"
+    }
+   ]
+  }
+ ]
+}
