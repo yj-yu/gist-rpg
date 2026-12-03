@@ -1,0 +1,41 @@
+{
+ "name": "GIST RPG",
+ "short_name": "GIST RPG",
+ "description": "광주과학기술원 광주캠퍼스를 걸어 다니는 3D 캠퍼스 RPG (비공식 팬 프로젝트)",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "id": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "any",
+ "background_color": "#a6192e",
+ "theme_color": "#a6192e",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "categories": [
+  "games",
+  "education"
+ ]
+}
