@@ -34,7 +34,25 @@
   {"id": "commence", "months": [2, 8], "icon": "🎓", "t": "학위수여식", "en": "Commencement", "hint": "오룡관 앞 꽃다발 구경 가기", "hintEn": "Go see the bouquets outside Oryong Hall", "rx": "오룡관", "xp": 60, "say": "여기는 여름에도 학위수여식이 있어요. 첫 박사가 8월에 나왔대요.", "sayEn": "There's a summer commencement here too. The first PhD was awarded in August."},
   {"id": "summer", "months": [7, 8], "icon": "🔬", "t": "여름 방학 연구 참여", "en": "Summer research break", "hint": "연구동 하나 골라 실험실 구경하기", "hintEn": "Pick a research building and peek into a lab", "kind": "lab", "xp": 50, "say": "방학이라 수업은 없는데 실험실 출석률은 오히려 올라가요.", "sayEn": "No classes over the break, yet lab attendance somehow goes up."},
   {"id": "fall", "months": [9], "icon": "🚲", "t": "2학기 개강", "en": "Fall semester starts", "hint": "체육관에서 새 학기 체력 다지기", "hintEn": "Build up some stamina at the gym for the new term", "rx": "^체육관$", "xp": 40, "say": "선선해지니까 주말마다 영산강 자전거 길이 붐벼요.", "sayEn": "Now that it's cooler, the Yeongsan River bike path is busy every weekend."},
-  {"id": "autumn", "months": [11], "icon": "🍂", "t": "늦가을 산책", "en": "Late autumn walk", "hint": "중앙도서관 창가에서 해 지는 것 보기", "hintEn": "Watch the sunset from a Central Library window seat", "rx": "중앙도서관", "xp": 40, "say": "시민의 숲에 낙엽이 쌓이면 조각들이 더 쓸쓸해 보여요.", "sayEn": "When leaves pile up in the Citizens' Forest, the sculptures look a bit lonelier."},
+  {"id": "lumiere", "months": [10], "icon": "✨", "t": "가을 축제 Lumiere", "en": "Lumiere fall festival", "hint": "국제관 들러 Culture Night 준비 구경하기", "hintEn": "Drop by the International House to watch Culture Night prep", "rx": "국제관", "xp": 60, "say": "가을 축제 Lumiere 날엔 국제학생들의 Culture Night도 같은 무대에 서요. 2024년에 둘이 처음 만났대요.", "sayEn": "On Lumiere day the international students' Culture Night shares the stage. The two first came together in 2024."},
+  {"id": "autumn", "months": [11], "icon": "🍂", "t": "늦가을 산책", "en": "Late autumn walk", "hint": "중앙도서관 창가에서 해 지는 것 보기", "hintEn": "Watch the sunset from a Central Library window seat", "rx": "중앙도서관", "xp": 40, "say": "11월엔 과학문화주간이라 동네 분들이 캠퍼스로 구경 와요. 시민의 숲 낙엽길도 그때가 제일 붐벼요.", "sayEn": "November brings Science Culture Week, and neighbors come to look around. The leafy paths in the Citizens' Forest are busiest then."},
   {"id": "winter", "months": [1], "icon": "❄️", "t": "겨울방학", "en": "Winter break", "hint": "대학원 기숙사 쪽 불빛 따라 걷기", "hintEn": "Follow the lights over to the grad dorms", "rx": "대학원 기숙사", "xp": 50, "say": "학부생은 다 집에 갔는데 대학원 기숙사 창문은 그대로 밝아요.", "sayEn": "The undergrads have all gone home, but the grad dorm windows are as bright as ever."}
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {"t": "오룡관 앞 자전거 숲에서 내 자전거를 한 번에 찾는다.", "en": "You find your bike in the forest of bikes outside Oryong Hall on the first try."},
+   {"t": "골라 담은 반찬 무게가 딱 예산만큼 나온다.", "en": "Your plate weighs in exactly at budget."},
+   {"t": "연못 오리가 오늘은 먼저 길을 비켜 준다.", "en": "The pond ducks step aside for you today."},
+   {"t": "건물 번호 앞 글자만 보고 강의실을 한 번에 찾는다.", "en": "One look at the building letter and you find your classroom."},
+   {"t": "실험이 일찍 끝나서 영산강 자전거길을 달린다.", "en": "Your experiment wraps up early, so you ride the Yeongsangang bike path."},
+   {"t": "하우스 파티 초대장이 과제 없는 주에 온다.", "en": "A house party invite arrives in a week with no assignments."}
+  ],
+  "items": [
+   {"i": "🔔", "n": "자전거 방울", "en": {"n": "Bicycle bell"}},
+   {"i": "🦆", "n": "오리 모양 지우개", "en": {"n": "Duck-shaped eraser"}},
+   {"i": "☕", "n": "실험실 머그컵", "en": {"n": "Lab mug"}},
+   {"i": "🔴", "n": "빨간 G 스티커", "en": {"n": "Red G sticker"}},
+   {"i": "🗿", "n": "시민의 숲 조각 엽서", "en": {"n": "Citizens' Forest sculpture postcard"}}
+  ]
+ }
 }

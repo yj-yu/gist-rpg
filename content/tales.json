@@ -255,12 +255,14 @@
    "icon": "🪨",
    "n": "분수 조약돌",
    "d": "대학본부 앞 작은 폭포 아래서 반들반들해진 돌.",
+   "h": "작은 폭포가 흐르는 본부 앞",
    "at": {
     "near": "^대학본부$"
    },
    "en": {
     "n": "Fountain pebble",
-    "d": "A stone polished smooth under the little waterfall at the Administration Building."
+    "d": "A stone polished smooth under the little waterfall at the Administration Building.",
+    "h": "Outside headquarters, by a tiny waterfall"
    }
   },
   {
@@ -268,12 +270,14 @@
    "icon": "🔴",
    "n": "빛 한 줄기",
    "d": "고등광기술연구소 창문 틈으로 새어 나온 빨간 빛. 맨눈으로 보지 말 것.",
+   "h": "빛을 다루는 연구소 창가",
    "at": {
     "near": "^고등광기술연구소$"
    },
    "en": {
     "n": "Beam of light",
-    "d": "A red beam leaking from a window at the photonics institute. Do not look straight at it."
+    "d": "A red beam leaking from a window at the photonics institute. Do not look straight at it.",
+    "h": "By the windows of the institute that works with light"
    }
   },
   {
@@ -281,12 +285,14 @@
    "icon": "🔑",
    "n": "자전거 열쇠",
    "d": "신입생 자전거 열쇠. 오룡관 앞 자전거 숲에서 잃어버리기 딱 좋다.",
+   "h": "시험장으로 변신하는 만능 강당 앞",
    "at": {
     "near": "^오룡관$"
    },
    "en": {
     "n": "Bike key",
-    "d": "A freshman's bike key. Very easy to lose in the bike forest at Oryong Hall."
+    "d": "A freshman's bike key. Very easy to lose in the bike forest at Oryong Hall.",
+    "h": "Outside the all-purpose hall that turns into an exam room"
    }
   },
   {
@@ -294,12 +300,14 @@
    "icon": "🚩",
    "n": "하우스 깃발",
    "d": "G, I, S, T 가운데 한 하우스의 작은 깃발. 다른 하우스 파티에 들고 가면 눈에 띈다.",
+   "h": "네 하우스가 함께 사는 학부 기숙사",
    "at": {
     "near": "^학사관 B동$"
    },
    "en": {
     "n": "House flag",
-    "d": "A small flag from one of the G, I, S, T houses. Bring it to another house's party and you'll be noticed."
+    "d": "A small flag from one of the G, I, S, T houses. Bring it to another house's party and you'll be noticed.",
+    "h": "The undergrad dorm where the four houses live"
    }
   },
   {
@@ -307,13 +315,15 @@
    "icon": "🦆",
    "n": "오리 깃털",
    "d": "캠퍼스 연못 오리가 흘리고 간 깃털.",
+   "h": "오리가 사는 캠퍼스 물가",
    "at": {
     "spot": "pond",
     "area": "^광주과학기술원 중앙연못$"
    },
    "en": {
     "n": "Duck feather",
-    "d": "A feather left behind by one of the campus pond ducks."
+    "d": "A feather left behind by one of the campus pond ducks.",
+    "h": "The campus water where the ducks live"
    }
   },
   {
@@ -321,12 +331,14 @@
    "icon": "🍱",
    "n": "골라 담는 식판",
    "d": "반찬을 골라 담고 무게만큼 마음도 무거워지는 학생회관 식판.",
+   "h": "담은 무게만큼 값을 내는 식당",
    "at": {
     "near": "^제1학생회관$"
    },
    "en": {
     "n": "Pick and pay tray",
-    "d": "A student union tray. Pick your sides, and your wallet feels each one."
+    "d": "A student union tray. Pick your sides, and your wallet feels each one.",
+    "h": "The cafeteria where you pay by weight"
    }
   },
   {
@@ -334,12 +346,14 @@
    "icon": "🅖",
    "n": "빨간 G 배지",
    "d": "열정과 도전을 뜻한다는 학교 상징 빨간 G.",
+   "h": "학부 강의 건물 가운데 첫째",
    "at": {
     "near": "^대학 A동$"
    },
    "en": {
     "n": "Red G badge",
-    "d": "The school's red G, said to stand for passion and ambition."
+    "d": "The school's red G, said to stand for passion and ambition.",
+    "h": "The first of the undergrad lecture buildings"
    }
   },
   {
@@ -347,12 +361,14 @@
    "icon": "📑",
    "n": "인용 많이 된 논문",
    "d": "중앙도서관 서가에서 삐져나온 논문 한 부. 여백이 다른 사람들 메모로 가득하다.",
+   "h": "논문이 빽빽이 꽂힌 서가 사이",
    "at": {
     "near": "^중앙도서관$"
    },
    "en": {
     "n": "Much cited paper",
-    "d": "A paper poking out of a library shelf, margins full of other people's notes."
+    "d": "A paper poking out of a library shelf, margins full of other people's notes.",
+    "h": "Between shelves packed with papers"
    }
   },
   {
@@ -360,13 +376,15 @@
    "icon": "🗺️",
    "n": "영산강 자전거길 지도",
    "d": "정문에서 담양까지 가는 길이 그려진 접이식 지도.",
+   "h": "담양 가는 길이 시작되는 문",
    "at": {
     "spot": "gate",
     "area": "^광주과학기술원$"
    },
    "en": {
     "n": "Yeongsan River bike map",
-    "d": "A folding map of the ride from the main gate to Damyang."
+    "d": "A folding map of the ride from the main gate to Damyang.",
+    "h": "The gate where the road to Damyang begins"
    }
   },
   {
@@ -374,12 +392,14 @@
    "icon": "🧭",
    "n": "건물 번호 나침반",
    "d": "C, N, S, E, W가 적힌 나침반. 건물 번호 앞 글자가 가운데와 동서남북 구역을 뜻한다.",
+   "h": "옛 학자의 호를 이름에 단 건물",
    "at": {
     "near": "^다산빌딩$"
    },
    "en": {
     "n": "Building code compass",
-    "d": "A compass marked C, N, S, E, W, the letters that start every building code: center, north, south, east, west."
+    "d": "A compass marked C, N, S, E, W, the letters that start every building code: center, north, south, east, west.",
+    "h": "The building named after an old scholar's pen name"
    }
   },
   {
@@ -387,12 +407,14 @@
    "icon": "🎫",
    "n": "Lumiere 입장 팔찌",
    "d": "가을 학생 축제 날 받은 반짝이는 팔찌.",
+   "h": "세계 곳곳에서 온 학생이 사는 건물",
    "at": {
     "near": "^국제관$"
    },
    "en": {
     "n": "Lumiere wristband",
-    "d": "A glowing wristband from the fall student festival."
+    "d": "A glowing wristband from the fall student festival.",
+    "h": "The building where students from around the world live"
    }
   }
  ],
@@ -413,6 +435,10 @@
     "2010년엔 학부가 생겨서 첫 신입생 100명이 들어왔대요. 제 때보다 캠퍼스가 훨씬 북적이네요.",
     "분수 아래 반들반들한 돌 하나 기념으로 챙겨 가요. 저도 하나 있어요."
    ],
+   "after": [
+    "오룡관까지 걸었군요. 졸업식도 축제도 시험도 다 거기서 해요. 저도 그 건물에서 학위를 받았어요.",
+    "가을 과학문화주간에 한번 와 봐요. 동네 분들로 캠퍼스가 북적여요."
+   ],
    "en": {
     "n": "Alumnus by the fountain",
     "role": "A graduate visiting campus after a long while",
@@ -421,6 +447,10 @@
      "The school was founded in 1993 and took its first grad students in 1995. In 2004 the English name changed from K-JIST to GIST.",
      "The undergraduate college opened in 2010 with 100 first-year students. Campus is much livelier than in my day.",
      "Take a smooth pebble from under the fountain as a keepsake. I have one too."
+    ],
+    "after": [
+     "You walked to Oryong Hall. Graduation, festivals, exams, it all happens there. I got my degree in that building too.",
+     "Come by during Science Culture Week in the fall. Neighbors fill the campus."
     ]
    }
   },
@@ -440,6 +470,10 @@
     "자전거는 받았지? 시험 기간에 오룡관 앞에 세우면 찾는 데 한참 걸리니까 표시해 둬.",
     "누가 하우스 깃발을 흘렸던데, 주워서 파티에 들고 오면 눈에 확 띌 거야."
    ],
+   "after": [
+    "정문까지 페달 밟았네? 그 길 그대로 영산강까지 이어져. 주말에 한번 달려 봐.",
+    "다음 하우스 파티 땐 네가 초대장 돌려. 다른 하우스 친구도 꼭 부르고."
+   ],
    "en": {
     "n": "House party senior",
     "role": "A sophomore who organizes house events",
@@ -448,6 +482,10 @@
      "Students run roommate matching and house rules. The best nights are when we invite other houses.",
      "Got your bike? During exams it gets lost in the crowd outside Oryong Hall, so mark it.",
      "Someone dropped a house flag. Bring it to the party and you'll stand out."
+    ],
+    "after": [
+     "You pedaled all the way to the main gate? That road runs straight to the Yeongsangang River. Ride it some weekend.",
+     "Next house party, you send the invites. And make sure to ask friends from the other houses."
     ]
    }
   },
@@ -491,6 +529,10 @@
     "2024년 가을엔 Lumiere와 Culture Night가 처음으로 한 무대에서 열렸대요. 저도 그 무대에 서 보고 싶어요.",
     "어제 리허설 끝나고 팔찌를 하나 잃어버렸어요. 반짝이니까 금방 보일 거예요."
    ],
+   "after": [
+    "무대까지 같이 와 줘서 고마워요! 가을 축제 날엔 여기 불빛이 정말 예뻐요.",
+    "그날 저도 우리 나라 음식을 들고 나올 거예요. 꼭 들러요."
+   ],
    "en": {
     "n": "Exchange student preparing Culture Night",
     "role": "An exchange student rehearsing for the festival at the International House",
@@ -499,6 +541,10 @@
      "International students have long held their own festival called Culture Night.",
      "In autumn 2024, Lumiere and Culture Night shared one stage for the first time. I want to be on that stage too.",
      "I lost a wristband after rehearsal yesterday. It sparkles, so it should be easy to spot."
+    ],
+    "after": [
+     "Thanks for walking to the stage with me! On fall festival night the lights here are beautiful.",
+     "I'll bring food from home that day. Make sure you stop by."
     ]
    }
   },
