@@ -528,5 +528,13 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {"n": "밴드 동아리 휴강익스프레스", "d": "일주일에 두 번 합주하고, 새내기 행사와 해마다 여는 정기공연 무대에 오른다.", "en": {"n": "Band Club Hyugang Express", "d": "Rehearses twice a week and plays the freshman events and an annual concert."}},
+  {"n": "농구 동아리 AND1", "d": "3대3부터 5대5까지 경기를 뛰고, 체력과 전술 훈련도 같이 한다.", "en": {"n": "Basketball Club AND1", "d": "Plays everything from 3-on-3 to full 5-on-5 games, with fitness and tactics training on the side."}},
+  {"n": "사진 동아리 지스냅", "d": "학교 행사를 찍고 출사와 사진전을 다녀온 뒤 한 해를 사진집으로 묶는다.", "en": {"n": "Photo Club G-Snap", "d": "Shoots campus events, goes on photo trips and contests, and binds the year into a photobook."}},
+  {"n": "보드게임 동아리 보드가드", "d": "처음 보는 사람끼리도 보드게임 한 판이면 금방 친해진다.", "en": {"n": "Board Game Club Board Guard", "d": "One round of a board game and strangers turn into friends."}},
+  {"n": "천체관측 동아리 스페이스바", "d": "망원경을 메고 별이 잘 보이는 곳을 찾아 관측 여행을 떠난다.", "en": {"n": "Astronomy Club Spacebar", "d": "Carries telescopes out on stargazing trips to wherever the sky is darkest."}},
+  {"n": "요리 동아리 이쑤시개", "d": "양념을 함께 사서 나눠 쓰고, 같이 요리하고, 학교 행사 때는 먹거리 부스를 연다.", "en": {"n": "Cooking Club Toothpick", "d": "Splits bulk seasonings, cooks together, and runs food booths at campus events."}}
  ]
 }
