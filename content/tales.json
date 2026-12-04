@@ -208,7 +208,7 @@
       "near": "^국제관$"
      },
      "n": "국제관",
-     "t": "외국인 학생들은 Culture Night라는 축제를 따로 열어 왔다. 2024년 가을에는 학생 축제 Lumiere와 Culture Night가 처음으로 한 무대에서 함께 열렸다.",
+     "t": "국제학생들은 Culture Night라는 축제를 따로 열어 왔다. 2024년 가을에는 학생 축제 Lumiere와 Culture Night가 처음으로 한 무대에서 함께 열렸다.",
      "en": {
       "n": "International House",
       "t": "International students have long held a festival of their own, Culture Night. In fall 2024 the student festival Lumiere and Culture Night shared one stage for the first time."
@@ -487,7 +487,7 @@
    "find": "lumiereticket",
    "lines": [
     "안녕하세요! 저는 국제관에 살아요. 가을 축제 준비로 요즘 바빠요.",
-    "외국인 학생들은 Culture Night라는 축제를 따로 열어 왔어요.",
+    "국제학생들은 Culture Night라는 축제를 따로 열어 왔어요.",
     "2024년 가을엔 Lumiere와 Culture Night가 처음으로 한 무대에서 열렸대요. 저도 그 무대에 서 보고 싶어요.",
     "어제 리허설 끝나고 팔찌를 하나 잃어버렸어요. 반짝이니까 금방 보일 거예요."
    ],
