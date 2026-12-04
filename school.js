@@ -197,3 +197,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
   ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["상추튀김", "Lettuce-wrapped fritters", "🥬", 1.16, 120], ["오리탕", "Duck soup", "🍲", 1.13, 180]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 공개 글에 재료 설명이 드물어 1990년대 지은 연구동은 붉은 벽돌 위주로 두고, 새로 지은 AI대학원과 중앙도서관은 유리로 맞춤
+window.SCHOOL.facades = { mix: { brick: .65, ribbon: .2, glass: .15 }, names: [["AI대학원|중앙도서관", "glass"], ["기혼자 아파트|교수아파트", "apt"], ["기숙사|학사관", "dorm"]], tint: { brick: "#ffffff" } };
