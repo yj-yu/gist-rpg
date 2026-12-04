@@ -1,0 +1,399 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "kjist",
+   "icon": "🔦",
+   "n": "K-JIST에서 GIST까지",
+   "xp": 80,
+   "intro": "대학원만 있던 연구 학교가 이름을 바꾸고, 학부를 열고, 논문 인용으로 세계에 이름을 알렸다. 오룡동 들판 위에 세운 30여 년을 걸어서 훑어보자.",
+   "steps": [
+    {
+     "at": {
+      "near": "^대학본부$"
+     },
+     "n": "대학본부",
+     "t": "1993년 세워져 1995년 첫 대학원생을 받았다. 건물 앞 조약돌 위로 물이 흘러내리는 분수가 작은 폭포처럼 보여 학교 명소로 꼽힌다.",
+     "en": {
+      "n": "Administration Building",
+      "t": "Founded in 1993, the institute took its first graduate students in 1995. Out front, water slides over pebbles like a tiny waterfall, a campus favorite."
+     }
+    },
+    {
+     "at": {
+      "near": "^고등광기술연구소$"
+     },
+     "n": "고등광기술연구소",
+     "t": "레이저와 빛을 다루는 연구소. 이 근처에서는 '빛이 세다'는 말이 날씨 얘기가 아닐 때가 많다.",
+     "en": {
+      "n": "Advanced Photonics Research Institute",
+      "t": "A research institute for lasers and light. Around here, 'the light is strong today' is usually not about the weather."
+     }
+    },
+    {
+     "at": {
+      "near": "^중앙도서관$"
+     },
+     "n": "중앙도서관",
+     "t": "2004년 영어 이름을 K-JIST에서 GIST로 바꿨다. 교수 1인당 논문 피인용 부문에서 QS 평가 세계 2위에 오른 적도 있으니, 여기 쌓인 논문들은 꽤 자주 불려 나간 셈이다.",
+     "en": {
+      "n": "Central Library",
+      "t": "In 2004 the English name changed from K-JIST to GIST. The school once ranked second in the world in the QS citations per faculty category, so the papers piled up here get called on often."
+     }
+    },
+    {
+     "at": {
+      "near": "^대학 A동$"
+     },
+     "n": "대학 A동",
+     "t": "2010년 학부인 GIST대학이 문을 열었고 첫 신입생은 100명이었다. 칼텍을 본떠 짠 과정이라 기초과학 수업도 한 반에 스무 명 안팎으로 작다.",
+     "en": {
+      "n": "College Building A",
+      "t": "The undergraduate GIST College opened in 2010 with 100 freshmen. Modeled on Caltech, even basic science classes run around twenty students each."
+     }
+    },
+    {
+     "at": {
+      "near": "^오룡관$"
+     },
+     "n": "오룡관",
+     "t": "학위수여식, 학생 축제, 동아리 공연이 열리는 대강당. 그런데 중간고사와 기말고사도 여기서 본다. 축제 무대와 시험장이 같은 곳이라니, 기분은 그날그날 다르다.",
+     "en": {
+      "n": "Oryong Hall",
+      "t": "The main hall for commencement, student festivals and club shows. Midterms and finals happen here too. Same room, very different moods depending on the day."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "GIST가 2004년 바꾸기 전 쓰던 영어 이름은?",
+    "o": [
+     "K-JIST",
+     "KGIST",
+     "GIT"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What English name did GIST use before changing it in 2004?",
+     "o": [
+      "K-JIST",
+      "KGIST",
+      "GIT"
+     ]
+    }
+   },
+   "en": {
+    "n": "From K-JIST to GIST",
+    "intro": "A graduate only research school changed its name, opened a college, and became known worldwide for citations. Walk through some thirty years built on the fields of Oryong-dong."
+   }
+  },
+  {
+   "id": "houses",
+   "icon": "🚲",
+   "n": "네 하우스와 한 사람 한 자전거",
+   "xp": 70,
+   "intro": "신입생은 학과 없이 들어와 G, I, S, T 네 하우스 가운데 하나에 산다. 그리고 자전거 한 대씩을 받아 캠퍼스를 누빈다. 하우스에서 출발해 자전거 바퀴 자국을 따라가 보자.",
+   "steps": [
+    {
+     "at": {
+      "near": "^학사관 A동$"
+     },
+     "n": "학사관",
+     "t": "기숙사는 G, I, S, T 네 하우스로 나뉜다. 룸메이트 배정과 규칙을 학생이 꾸리고, 다른 하우스 친구를 초대해 파티도 연다. 영화 속 마법 학교 기숙사 같다는 말이 나올 만하다.",
+     "en": {
+      "n": "Undergraduate Dorms",
+      "t": "The dorms split into four houses: G, I, S and T. Students run room assignments and house rules themselves, and throw parties for friends from other houses. No wonder people compare it to a wizarding school."
+     }
+    },
+    {
+     "at": {
+      "near": "^제1학생회관$"
+     },
+     "n": "제1학생회관",
+     "t": "식당은 먹고 싶은 반찬을 골라 담고 그만큼 값을 치르는 방식이다. 같은 건물에 수영장과 사우나까지 있어 하루를 여기서 다 보내는 사람도 있다.",
+     "en": {
+      "n": "Student Union 1",
+      "t": "The cafeteria lets you pick your own side dishes and pay for what you take. A pool and sauna share the building, so some people spend their whole day here."
+     }
+    },
+    {
+     "at": {
+      "near": "^오룡관$"
+     },
+     "n": "오룡관 앞 자전거 숲",
+     "t": "신입생에게 적은 보증금으로 새 자전거를 한 대씩 주는 제도가 학교 소개에 나온다. 시험 기간이면 오룡관 앞이 자전거로 빽빽해서 내 것을 찾는 데 시험 한 문제만큼 시간이 든다.",
+     "en": {
+      "n": "Bike Forest at Oryong Hall",
+      "t": "School features describe freshmen getting a new bike for a small deposit. During exams the front of Oryong Hall fills with bikes, and finding yours takes about as long as one exam question."
+     }
+    },
+    {
+     "at": {
+      "spot": "gate",
+      "area": "^광주과학기술원$"
+     },
+     "n": "정문",
+     "t": "주말이면 정문을 나서 영산강 자전거길로 향하는 학생이 많다. 강을 따라 담양까지 편도 20km쯤, 다녀오면 다리가 실험 결과보다 먼저 답을 준다.",
+     "en": {
+      "n": "Main Gate",
+      "t": "On weekends plenty of students ride out this gate to the Yeongsan River bike path. It is about 20 km one way to Damyang, and your legs give you results before the lab does."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "GIST 학부 기숙사 네 하우스의 이름을 이으면?",
+    "o": [
+     "G, I, S, T",
+     "A, B, C, D",
+     "동, 서, 남, 북"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What are the four undergraduate houses at GIST called?",
+     "o": [
+      "G, I, S, T",
+      "A, B, C, D",
+      "East, West, South, North"
+     ]
+    }
+   },
+   "en": {
+    "n": "Four Houses, One Bike Each",
+    "intro": "Freshmen arrive without a major and live in one of four houses: G, I, S or T. They also get a bike to roam campus. Start at the houses and follow the tire tracks."
+   }
+  },
+  {
+   "id": "lumiere",
+   "icon": "🦆",
+   "n": "연못과 숲, 그리고 가을 축제",
+   "xp": 70,
+   "intro": "실험실 불이 늦게 꺼지는 학교에도 쉼표는 있다. 오리가 사는 물가와 조각이 선 숲을 지나 가을 축제 무대까지 걸어 보자.",
+   "steps": [
+    {
+     "at": {
+      "spot": "pond",
+      "area": "^광주과학기술원 중앙연못$"
+     },
+     "n": "중앙연못",
+     "t": "캠퍼스 물가에는 오리가 산다. 학교 소개 기사에도 캠퍼스 커플이 둘만의 시간을 보내는 곳으로 나온다. 혼자 와서 오리 숫자를 세는 것도 나쁘지 않다.",
+     "en": {
+      "n": "Central Pond",
+      "t": "Ducks live by the campus water. School features even mention it as where campus couples get time alone. Coming solo to count ducks is fine too."
+     }
+    },
+    {
+     "at": {
+      "spot": "forest",
+      "area": "^GIST 중앙숲$"
+     },
+     "n": "중앙숲",
+     "t": "나무 사이를 걷는 짧은 숲길. 캠퍼스에는 조각 작품이 선 작은 공원 '시민의 숲'도 있다. 논문 생각이 엉킬 때 한 바퀴 돌기 좋다.",
+     "en": {
+      "n": "Central Forest",
+      "t": "A short path through the trees. Campus also has a small park called the Citizens' Forest, with sculptures among the trees. A good loop when your thesis thoughts get tangled."
+     }
+    },
+    {
+     "at": {
+      "near": "^제2학생회관$"
+     },
+     "n": "제2학생회관 분수",
+     "t": "분수 두 개가 나란히 물을 뿜는다. 여름 저녁엔 물소리만 들어도 한결 시원하다.",
+     "en": {
+      "n": "Student Union 2 Fountains",
+      "t": "Two fountains spray side by side. On summer evenings the sound alone cools you down."
+     }
+    },
+    {
+     "at": {
+      "near": "^국제관$"
+     },
+     "n": "국제관",
+     "t": "외국인 학생들은 Culture Night라는 축제를 따로 열어 왔다. 2024년 가을에는 학생 축제 Lumiere와 Culture Night가 처음으로 한 무대에서 함께 열렸다.",
+     "en": {
+      "n": "International House",
+      "t": "International students have long held a festival of their own, Culture Night. In fall 2024 the student festival Lumiere and Culture Night shared one stage for the first time."
+     }
+    },
+    {
+     "at": {
+      "near": "^오룡관$"
+     },
+     "n": "오룡관 축제 무대",
+     "t": "가을이면 과학문화주간도 열려 동네 사람들이 캠퍼스로 놀러 온다. 시험을 치던 그 강당이 이 주간에는 공연장이 된다.",
+     "en": {
+      "n": "Oryong Hall Festival Stage",
+      "t": "Every fall the Science Culture Week brings neighbors onto campus. The hall where you sat exams turns into a concert venue."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "2024년 가을, 학생 축제 Lumiere와 처음 함께 열린 축제는?",
+    "o": [
+     "Culture Night",
+     "Moon Night",
+     "Star Night"
+    ],
+    "a": 0,
+    "en": {
+     "q": "In fall 2024, which festival joined the student festival Lumiere for the first time?",
+     "o": [
+      "Culture Night",
+      "Moon Night",
+      "Star Night"
+     ]
+    }
+   },
+   "en": {
+    "n": "Pond, Forest and the Fall Festival",
+    "intro": "Even a school whose lab lights go out late needs a pause. Pass the water where ducks live and the forest with sculptures, then end at the fall festival stage."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "pebble",
+   "icon": "🪨",
+   "n": "분수 조약돌",
+   "d": "대학본부 앞 작은 폭포 아래서 반들반들해진 돌.",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "en": {
+    "n": "Fountain pebble",
+    "d": "A stone polished smooth under the little waterfall at the Administration Building."
+   }
+  },
+  {
+   "id": "laserbeam",
+   "icon": "🔴",
+   "n": "빛 한 줄기",
+   "d": "고등광기술연구소 창문 틈으로 새어 나온 빨간 빛. 맨눈으로 보지 말 것.",
+   "at": {
+    "near": "^고등광기술연구소$"
+   },
+   "en": {
+    "n": "Beam of light",
+    "d": "A red beam leaking from a window at the photonics institute. Do not look straight at it."
+   }
+  },
+  {
+   "id": "bikekey",
+   "icon": "🔑",
+   "n": "자전거 열쇠",
+   "d": "신입생 자전거 열쇠. 오룡관 앞 자전거 숲에서 잃어버리기 딱 좋다.",
+   "at": {
+    "near": "^오룡관$"
+   },
+   "en": {
+    "n": "Bike key",
+    "d": "A freshman's bike key. Very easy to lose in the bike forest at Oryong Hall."
+   }
+  },
+  {
+   "id": "houseflag",
+   "icon": "🚩",
+   "n": "하우스 깃발",
+   "d": "G, I, S, T 가운데 한 하우스의 작은 깃발. 다른 하우스 파티에 들고 가면 눈에 띈다.",
+   "at": {
+    "near": "^학사관 B동$"
+   },
+   "en": {
+    "n": "House flag",
+    "d": "A small flag from one of the G, I, S, T houses. Bring it to another house's party and you'll be noticed."
+   }
+  },
+  {
+   "id": "duckfeather",
+   "icon": "🦆",
+   "n": "오리 깃털",
+   "d": "캠퍼스 연못 오리가 흘리고 간 깃털.",
+   "at": {
+    "spot": "pond",
+    "area": "^광주과학기술원 중앙연못$"
+   },
+   "en": {
+    "n": "Duck feather",
+    "d": "A feather left behind by one of the campus pond ducks."
+   }
+  },
+  {
+   "id": "tray",
+   "icon": "🍱",
+   "n": "골라 담는 식판",
+   "d": "반찬을 골라 담고 무게만큼 마음도 무거워지는 학생회관 식판.",
+   "at": {
+    "near": "^제1학생회관$"
+   },
+   "en": {
+    "n": "Pick and pay tray",
+    "d": "A student union tray. Pick your sides, and your wallet feels each one."
+   }
+  },
+  {
+   "id": "redg",
+   "icon": "🅖",
+   "n": "빨간 G 배지",
+   "d": "열정과 도전을 뜻한다는 학교 상징 빨간 G.",
+   "at": {
+    "near": "^대학 A동$"
+   },
+   "en": {
+    "n": "Red G badge",
+    "d": "The school's red G, said to stand for passion and ambition."
+   }
+  },
+  {
+   "id": "citation",
+   "icon": "📑",
+   "n": "인용 많이 된 논문",
+   "d": "중앙도서관 서가에서 삐져나온 논문 한 부. 여백이 다른 사람들 메모로 가득하다.",
+   "at": {
+    "near": "^중앙도서관$"
+   },
+   "en": {
+    "n": "Much cited paper",
+    "d": "A paper poking out of a library shelf, margins full of other people's notes."
+   }
+  },
+  {
+   "id": "bikemap",
+   "icon": "🗺️",
+   "n": "영산강 자전거길 지도",
+   "d": "정문에서 담양까지 가는 길이 그려진 접이식 지도.",
+   "at": {
+    "spot": "gate",
+    "area": "^광주과학기술원$"
+   },
+   "en": {
+    "n": "Yeongsan River bike map",
+    "d": "A folding map of the ride from the main gate to Damyang."
+   }
+  },
+  {
+   "id": "codecompass",
+   "icon": "🧭",
+   "n": "건물 번호 나침반",
+   "d": "C, N, S, E, W가 적힌 나침반. 건물 번호 앞 글자가 가운데와 동서남북 구역을 뜻한다.",
+   "at": {
+    "near": "^다산빌딩$"
+   },
+   "en": {
+    "n": "Building code compass",
+    "d": "A compass marked C, N, S, E, W, the letters that start every building code: center, north, south, east, west."
+   }
+  },
+  {
+   "id": "lumiereticket",
+   "icon": "🎫",
+   "n": "Lumiere 입장 팔찌",
+   "d": "가을 학생 축제 날 받은 반짝이는 팔찌.",
+   "at": {
+    "near": "^국제관$"
+   },
+   "en": {
+    "n": "Lumiere wristband",
+    "d": "A glowing wristband from the fall student festival."
+   }
+  }
+ ]
+}
