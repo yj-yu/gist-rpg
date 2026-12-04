@@ -14,7 +14,11 @@
   {"t": "광주 시내 나가는 날은 거의 소풍 가는 기분이에요.", "en": "A trip into downtown Gwangju feels almost like a school outing."},
   {"t": "여름엔 덥고 습해서 연구실 에어컨이 그렇게 고마울 수가 없어요.", "en": "Summers are hot and humid. I've never been so grateful for lab air conditioning."},
   {"t": "옛 이름이 K-JIST였다고 하면 후배들이 처음 듣는 표정을 지어요.", "en": "When I mention the old name K-JIST, younger students look like it's news to them."},
-  {"t": "질문 많이 하는 게 여기 분위기예요. 저도 덕분에 덜 부끄러워졌어요.", "en": "Asking lots of questions is the culture here. It made me less shy too."}
+  {"t": "질문 많이 하는 게 여기 분위기예요. 저도 덕분에 덜 부끄러워졌어요.", "en": "Asking lots of questions is the culture here. It made me less shy too."},
+  {"t": "광주 오면 꼭 송정 떡갈비 먹어 보래요. 첫 주말에 바로 갔어요.", "en": "Everyone says you have to try Songjeong tteok-galbi in Gwangju. I went the very first weekend."},
+  {"t": "무등산이 멀리 보이는 날은 공기가 맑은 날이에요. 그런 날은 실험도 잘 될 것 같아요.", "en": "If you can see Mudeungsan in the distance, the air is clear. Feels like experiments will go well on those days."},
+  {"t": "광주 기아 경기 있는 날엔 연구실 단톡방이 야구 중계로 바뀌어요.", "en": "When the Gwangju team has a game, the lab group chat turns into a play-by-play."},
+  {"t": "오월이면 광주 시내 곳곳에 5월 민주화운동을 기리는 현수막이 걸려요. 그 무게를 조금씩 배우게 돼요.", "en": "Every May, banners remembering the May 18 uprising go up all over Gwangju. You slowly learn the weight of it."}
  ],
  "near": [
   {"rx": "오룡관", "t": "오룡관은 졸업식, 축제, 시험장까지 다 해요. 학교의 만능 건물이에요.", "en": "Oryong Hall does commencement, festivals and exams. It's the school's all-purpose building."},
@@ -23,7 +27,19 @@
   {"rx": "학사관", "t": "학사관 하우스마다 분위기가 달라요. G, I, S, T 중에 어디세요?", "en": "Each dorm house has its own vibe. G, I, S or T, which are you?"},
   {"rx": "대학원 기숙사", "t": "대학원 기숙사 쪽은 밤늦게까지 불이 많이 켜져 있어요.", "en": "Lots of lights stay on late over at the graduate dorms."},
   {"rx": "학생회관", "t": "학생회관 식당 메뉴 확인하는 게 아침 첫 일과예요.", "en": "Checking the Student Union menu is my first task every morning."},
-  {"rx": "체육관", "t": "체육관에서 땀 좀 흘리면 막혔던 증명이 풀리기도 해요.", "en": "Sweat it out at the gym and sometimes a stuck proof comes loose."}
+  {"rx": "체육관", "t": "체육관에서 땀 좀 흘리면 막혔던 증명이 풀리기도 해요.", "en": "Sweat it out at the gym and sometimes a stuck proof comes loose."},
+  {"rx": "전기전자컴퓨터공학동", "t": "전기전자컴퓨터공학동은 A, B, C 세 동이에요. 연구실 찾다 보면 세 동을 다 한 바퀴 돌아요.", "en": "The EECS building has three wings, A, B and C. Looking for a lab, I usually tour all three."},
+  {"rx": "기계공학동", "t": "기계공학동 앞에서 드론이 낮게 떠 있는 날이 있어요. 시험 비행이니 고개만 살짝 숙여요.", "en": "Some days a drone hovers low outside the mechanical engineering building. Test flight, so I just duck a little."},
+  {"rx": "생명과학동", "t": "생명과학동은 주말에도 배양 시간 맞추러 오는 사람이 많아요. 세포가 시간표를 정해요.", "en": "Plenty of people come into the life sciences building on weekends to tend cultures. The cells set the schedule."},
+  {"rx": "신소재공학동", "t": "신소재공학동 복도 진열장엔 이상하게 반짝이는 시료가 있어요. 뭔지 물어보면 설명이 길어요.", "en": "The display case in the materials building has oddly shiny samples. Ask what they are and the answer is long."},
+  {"rx": "지구환경공학동", "t": "지구환경공학동 사람들은 비 오는 날을 좋아해요. 시료 채취하기 좋은 날이래요.", "en": "The environmental engineering crowd loves rainy days. Good sampling weather, they say."},
+  {"rx": "인공지능관|AI대학원", "t": "인공지능관 서버실 쪽은 겨울에도 따뜻해요. GPU가 난로 역할을 해요.", "en": "Near the AI building server room it's warm even in winter. The GPUs double as a heater."},
+  {"rx": "중앙연구기기센터", "t": "중앙연구기기센터 장비는 예약이 금방 차요. 새벽 시간대를 노리는 사람도 있어요.", "en": "The central instrument center books up fast. Some people aim for the dawn slots."},
+  {"rx": "신재생에너지연구동", "t": "신재생에너지연구동 옥상 태양광 패널이 햇빛을 받으면 괜히 저도 충전되는 기분이에요.", "en": "When sun hits the solar panels on the renewable energy building, I feel a little recharged too."},
+  {"rx": "GIST Cherry Blossom Road", "t": "봄에 벚꽃길 걸으면 연구실 가는 길이 축제 같아요. 사진 찍다 미팅에 늦을 뻔했어요.", "en": "Walk the cherry blossom road in spring and the way to the lab feels like a festival. I nearly missed a meeting taking photos."},
+  {"rx": "GIST 중앙숲|거울못", "t": "거울못에 구름이 비치는 날은 숲 벤치에 앉아 멍하니 있어요. 그게 제 휴식 루틴이에요.", "en": "When clouds reflect in the mirror pond, I sit on a bench in the woods and zone out. That's my break routine."},
+  {"rx": "로사리움", "t": "장미 피는 철엔 로사리움 쪽 공기부터 달라요. 지나가는 사람마다 한 번씩 멈춰요.", "en": "In rose season the air around the Rosarium changes. Everyone passing stops for a moment."},
+  {"rx": "국제관", "t": "국제관 라운지에선 여러 나라 말이 섞여 들려요. 영어 연습 상대 찾기 좋아요.", "en": "The international house lounge is full of different languages. Great place to find an English practice partner."}
  ]
 ,
  "seasons": [
