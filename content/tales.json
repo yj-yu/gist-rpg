@@ -395,5 +395,138 @@
     "d": "A glowing wristband from the fall student festival."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "alumnus",
+   "icon": "⛲",
+   "n": "분수 앞 졸업생",
+   "role": "졸업하고 오랜만에 캠퍼스를 찾은 동문",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "trail": "kjist",
+   "find": "pebble",
+   "lines": [
+    "여기 분수 아직 그대로네요. 조약돌 위로 물이 흘러서 작은 폭포 같죠.",
+    "학교는 1993년에 세워지고 1995년에 첫 대학원생을 받았어요. 2004년엔 영어 이름이 K-JIST에서 GIST로 바뀌었고요.",
+    "2010년엔 학부가 생겨서 첫 신입생 100명이 들어왔대요. 제 때보다 캠퍼스가 훨씬 북적이네요.",
+    "분수 아래 반들반들한 돌 하나 기념으로 챙겨 가요. 저도 하나 있어요."
+   ],
+   "en": {
+    "n": "Alumnus by the fountain",
+    "role": "A graduate visiting campus after a long while",
+    "lines": [
+     "The fountain's still here. Water runs over the pebbles like a little waterfall.",
+     "The school was founded in 1993 and took its first grad students in 1995. In 2004 the English name changed from K-JIST to GIST.",
+     "The undergraduate college opened in 2010 with 100 first-year students. Campus is much livelier than in my day.",
+     "Take a smooth pebble from under the fountain as a keepsake. I have one too."
+    ]
+   }
+  },
+  {
+   "id": "housesenior",
+   "icon": "🚲",
+   "n": "하우스 파티 선배",
+   "role": "하우스 행사를 꾸리는 2학년 선배",
+   "at": {
+    "near": "^학사관 B동$"
+   },
+   "trail": "houses",
+   "find": "houseflag",
+   "lines": [
+    "G, I, S, T 가운데 어느 하우스야? 아직 몰라도 괜찮아. 일단 파티에 와.",
+    "룸메이트 배정도 규칙도 학생들이 꾸려. 다른 하우스 친구 초대하는 날이 제일 재밌어.",
+    "자전거는 받았지? 시험 기간에 오룡관 앞에 세우면 찾는 데 한참 걸리니까 표시해 둬.",
+    "누가 하우스 깃발을 흘렸던데, 주워서 파티에 들고 오면 눈에 확 띌 거야."
+   ],
+   "en": {
+    "n": "House party senior",
+    "role": "A sophomore who organizes house events",
+    "lines": [
+     "Which house are you, G, I, S or T? Don't know yet? Fine, just come to the party.",
+     "Students run roommate matching and house rules. The best nights are when we invite other houses.",
+     "Got your bike? During exams it gets lost in the crowd outside Oryong Hall, so mark it.",
+     "Someone dropped a house flag. Bring it to the party and you'll stand out."
+    ]
+   }
+  },
+  {
+   "id": "traylover",
+   "icon": "🍱",
+   "n": "식판 저울 고민러",
+   "role": "학생회관 식당에서 반찬 무게를 고민하는 대학원생",
+   "at": {
+    "near": "^제1학생회관$"
+   },
+   "find": "tray",
+   "lines": [
+    "여긴 반찬을 골라 담고 담은 만큼 값을 내요. 욕심을 내면 지갑이 먼저 알아채요.",
+    "같은 건물에 수영장이랑 사우나도 있어요. 밥 먹고 수영하고 씻으면 하루가 여기서 끝나요.",
+    "오늘은 반찬을 조금만 담았어요. 대신 디저트를 노리는 중입니다."
+   ],
+   "en": {
+    "n": "Tray weigher",
+    "role": "A grad student who weighs side dishes carefully at the student center",
+    "lines": [
+     "Here you pick your side dishes and pay by how much you take. Get greedy and your wallet notices first.",
+     "The same building has a pool and a sauna. Eat, swim, wash, and the whole day is gone.",
+     "I took a small portion today. Saving room for dessert."
+    ]
+   }
+  },
+  {
+   "id": "cultureNight",
+   "icon": "🎆",
+   "n": "Culture Night 준비하는 교환학생",
+   "role": "국제관에서 축제 무대를 준비하는 교환학생",
+   "at": {
+    "near": "^국제관$"
+   },
+   "trail": "lumiere",
+   "find": "lumiereticket",
+   "lines": [
+    "안녕하세요! 저는 국제관에 살아요. 가을 축제 준비로 요즘 바빠요.",
+    "외국인 학생들은 Culture Night라는 축제를 따로 열어 왔어요.",
+    "2024년 가을엔 Lumiere와 Culture Night가 처음으로 한 무대에서 열렸대요. 저도 그 무대에 서 보고 싶어요.",
+    "어제 리허설 끝나고 팔찌를 하나 잃어버렸어요. 반짝이니까 금방 보일 거예요."
+   ],
+   "en": {
+    "n": "Exchange student preparing Culture Night",
+    "role": "An exchange student rehearsing for the festival at the International House",
+    "lines": [
+     "Hi! I live in the International House. I'm busy getting ready for the autumn festival.",
+     "International students have long held their own festival called Culture Night.",
+     "In autumn 2024, Lumiere and Culture Night shared one stage for the first time. I want to be on that stage too.",
+     "I lost a wristband after rehearsal yesterday. It sparkles, so it should be easy to spot."
+    ]
+   }
+  },
+  {
+   "id": "duckcounter",
+   "icon": "🦆",
+   "n": "연못 오리 세는 주민",
+   "role": "아침마다 오리 숫자를 세는 오룡동 주민",
+   "at": {
+    "area": "^광주과학기술원 중앙연못$"
+   },
+   "find": "duckfeather",
+   "lines": [
+    "어제는 오리가 일곱 마리였는데 오늘은 몇이려나. 이게 내 아침 일과예요.",
+    "학생 커플들이 저 벤치에 많이 앉아요. 나는 오리 쪽이 더 궁금하지만.",
+    "숲길도 짧게 한 바퀴 돌아 봐요. 논문 생각이 엉킨 학생들이 자주 걷더라고요.",
+    "물가에 깃털이 떨어져 있으면 오리가 놓고 간 인사라고 생각해요."
+   ],
+   "en": {
+    "n": "Duck-counting neighbor",
+    "role": "A local who counts the pond ducks every morning",
+    "lines": [
+     "Yesterday there were seven ducks. How many today? That's my morning routine.",
+     "Student couples love those benches. I'm more interested in the ducks.",
+     "Take a short loop through the woods too. Students tangled up in their papers walk there a lot.",
+     "If you find a feather by the water, think of it as the ducks saying hello."
+    ]
+   }
+  }
  ]
 }
