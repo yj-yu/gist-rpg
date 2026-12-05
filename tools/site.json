@@ -1,7 +1,7 @@
 {
-  "ref_prefix": "^\\s*([NEWSC]\\d+(?:-\\d+)?)\\s+",
-  "prefer_ko": true,
-  "en_from_name": true,
+ "ref_prefix": "^\\s*([NEWSC]\\d+(?:-\\d+)?)\\s+",
+ "prefer_ko": true,
+ "en_from_name": true,
  "school": "광주과학기술원",
  "school_en": "Gwangju Institute of Science and Technology",
  "name": "광주과학기술원 광주캠퍼스",
@@ -99,5 +99,47 @@
   "Graduate School Dormitory 1~8": "대학원 기숙사 1~8동",
   "GIST Childcare Center": "GIST 어린이집",
   "Faculty Housing": "교수 숙소"
- }
+ },
+ "overrides_osm": {
+  "1171660256": {
+   "n": "기혼자 아파트 F",
+   "en": "Married Student Apartment F",
+   "k": "dorm"
+  },
+  "1171660257": {
+   "n": "기혼자 아파트 E",
+   "en": "Married Student Apartment E",
+   "k": "dorm"
+  },
+  "1171660264": {
+   "n": "기혼자 아파트 G",
+   "en": "Married Student Apartment G",
+   "k": "dorm"
+  },
+  "1171660265": {
+   "n": "교원사택 N",
+   "en": "Faculty Housing N",
+   "k": "dorm"
+  },
+  "1171660266": {
+   "n": "교수사택 1동",
+   "en": "Faculty Housing 1",
+   "k": "dorm"
+  },
+  "1171660267": {
+   "n": "교수사택 2동",
+   "en": "Faculty Housing 2",
+   "k": "dorm"
+  },
+  "1171660268": {
+   "n": "교원사택",
+   "en": "Faculty Housing",
+   "k": "dorm"
+  },
+  "1203472993": {
+   "n": "자연과학동",
+   "en": "Natural Science Building"
+  }
+ },
+ "_overrides_osm_note": "2026-12-05 카카오맵 건물 표기와 대조해 이름을 붙였다(OSM way id 기준)."
 }
