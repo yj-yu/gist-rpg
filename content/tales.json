@@ -333,6 +333,69 @@
     "n": "From Oryong Fields to Science Valley",
     "intro": "The school's address, Oryong-dong, comes from a dragon story. An industrial park was planned over fields where several villages met, and a research school rose at one corner. Walk from the neighborhood's name to the reason the school is here."
    }
+  },
+  {
+   "id": "ssangam",
+   "icon": "🌳",
+   "n": "쌍암 마을의 할아버지 나무",
+   "intro": "학교 앞 동네 이름은 쌍암동이다. 연구 단지 아파트 사이에도 옛 마을 이름과 당산나무가 남아 있다. 정문을 나서 길 건너 공원까지 걸어 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "poi": "^과학기술원앞$"
+     },
+     "n": "과학기술원앞 사거리",
+     "t": "조선 후기 이 일대는 천곡리의 구암촌과 응암촌이었다. 1914년 행정구역을 고치며 응암리, 구암리에 오룡리 일부를 합쳐 쌍암리가 됐다. 바위 암 자가 든 마을 둘이 한 이름으로 묶인 셈이다.",
+     "en": {
+      "n": "GIST Entrance Crossing",
+      "t": "In the late Joseon era this area held the villages of Guam and Eungam. In 1914 the colonial reorganization merged Eungam-ri, Guam-ri and part of Oryong-ri into Ssangam-ri, 'twin rocks', two villages with 'rock' in their names under one."
+     }
+    },
+    {
+     "at": {
+      "area": "^쌍암제$"
+     },
+     "n": "쌍암공원 호수",
+     "t": "공원 한가운데 호수는 사람이 만든 것이다. 아파트 단지와 공공기관 사이 쉼터로 만든 공원이 서른 해를 넘기자 2025년 다시 손보는 공사를 시작했다. 공원도 정기 점검을 받는다.",
+     "en": {
+      "n": "Ssangam Park Lake",
+      "t": "The lake at the park's heart is man-made. Built as a breather between apartment blocks and public offices, the park passed thirty years and began a makeover in 2025. Even parks get their scheduled maintenance."
+     }
+    },
+    {
+     "at": {
+      "area": "^쌍암공원$"
+     },
+     "n": "할아버지 당산나무",
+     "t": "수령 230년이 넘은 왕버들이다. 원래 포산마을에 있던 두 그루 가운데 하나로, 이 나무는 이곳으로 옮겨 할아버지 당산나무, 짝인 팽나무는 응암공원으로 가 할머니 당산나무가 됐다. 지금도 정월대보름이면 당산제를 지낸다.",
+     "en": {
+      "n": "Grandfather Village Tree",
+      "t": "A Korean willow (wangbeodeul) more than 230 years old. It was one of two trees from Posan village: this one moved here as the grandfather guardian tree, while its partner, a hackberry, went to Eungam Park as the grandmother tree. Villagers still hold a rite here on the first full moon of the lunar year."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "쌍암공원 할아버지 당산나무의 짝인 할머니 나무는 어디로 옮겨 갔을까요?",
+    "o": [
+     "응암공원",
+     "중앙숲",
+     "거울못"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Where did the grandmother tree, partner of Ssangam Park's grandfather tree, move to?",
+     "o": [
+      "Eungam Park",
+      "Central Forest",
+      "Mirror Pond"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Grandfather Tree of Ssangam",
+    "intro": "The neighborhood in front of campus is Ssangam-dong. Old village names and a guardian tree survive between the research-district apartments. Head out the gate and cross to the park."
+   }
   }
  ],
  "finds": [
